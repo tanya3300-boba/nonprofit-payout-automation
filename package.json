@@ -1,0 +1,8 @@
+{
+  "name": "nonprofit-payout-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Google Apps Script workflow that turns reimbursement requests and forwarded receipts into a reviewed bank batch file.",
+  "scripts": { "test": "node --test tests/payout.test.js", "demo": "node tests/demo.js" },
+  "engines": { "node": ">=20" }
+}
